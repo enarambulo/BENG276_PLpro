@@ -1,0 +1,248 @@
++ source /home/enarambulo/miniforge3/etc/profile.d/conda.sh
+++ export CONDA_EXE=/home/enarambulo/miniforge3/bin/conda
+++ CONDA_EXE=/home/enarambulo/miniforge3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/home/enarambulo/miniforge3/bin/python
+++ CONDA_PYTHON_EXE=/home/enarambulo/miniforge3/bin/python
+++ '[' -z x ']'
+++ hostname
++ echo 'Running on node: eevee.bethellab.ucsd.edu'
++ echo CUDA_VISIBLE_DEVICES=1
++ nvidia-smi
++ conda activate seekr2
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate seekr2
++ '[' -n '' ']'
++ local ask_conda
+++ PS1=
+++ __conda_exe shell.posix activate seekr2
+++ /home/enarambulo/miniforge3/bin/conda shell.posix activate seekr2
++ ask_conda='. "/home/enarambulo/miniforge3/etc/conda/deactivate.d/libxml2_deactivate.sh"
+. "/home/enarambulo/miniforge3/etc/conda/deactivate.d/libglib_deactivate.sh"
+PS1='\''(seekr2) '\''
+export PATH='\''/home/enarambulo/miniforge3/envs/seekr2/bin:/home/enarambulo/miniforge3/condabin:/home/enarambulo/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/bin/remote-cli:/usr/share/Modules/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin'\''
+export CONDA_PREFIX='\''/home/enarambulo/miniforge3/envs/seekr2'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''seekr2'\''
+export CONDA_PROMPT_MODIFIER='\''(seekr2) '\''
+export CONDA_PREFIX_1='\''/home/enarambulo/miniforge3'\''
+export CONDA_EXE='\''/home/enarambulo/miniforge3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/home/enarambulo/miniforge3/bin/python'\''
+. "/home/enarambulo/miniforge3/envs/seekr2/etc/conda/activate.d/libglib_activate.sh"
+. "/home/enarambulo/miniforge3/envs/seekr2/etc/conda/activate.d/libxml2-split_activate.sh"'
++ eval '. "/home/enarambulo/miniforge3/etc/conda/deactivate.d/libxml2_deactivate.sh"
+. "/home/enarambulo/miniforge3/etc/conda/deactivate.d/libglib_deactivate.sh"
+PS1='\''(seekr2) '\''
+export PATH='\''/home/enarambulo/miniforge3/envs/seekr2/bin:/home/enarambulo/miniforge3/condabin:/home/enarambulo/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/bin/remote-cli:/usr/share/Modules/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin'\''
+export CONDA_PREFIX='\''/home/enarambulo/miniforge3/envs/seekr2'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''seekr2'\''
+export CONDA_PROMPT_MODIFIER='\''(seekr2) '\''
+export CONDA_PREFIX_1='\''/home/enarambulo/miniforge3'\''
+export CONDA_EXE='\''/home/enarambulo/miniforge3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/home/enarambulo/miniforge3/bin/python'\''
+. "/home/enarambulo/miniforge3/envs/seekr2/etc/conda/activate.d/libglib_activate.sh"
+. "/home/enarambulo/miniforge3/envs/seekr2/etc/conda/activate.d/libxml2-split_activate.sh"'
+++ . /home/enarambulo/miniforge3/etc/conda/deactivate.d/libxml2_deactivate.sh
++++ test -n ''
++++ unset XML_CATALOG_FILES
++++ unset xml_catalog_files_libxml2
+++ . /home/enarambulo/miniforge3/etc/conda/deactivate.d/libglib_deactivate.sh
++++ export GSETTINGS_SCHEMA_DIR=
++++ GSETTINGS_SCHEMA_DIR=
++++ unset GSETTINGS_SCHEMA_DIR_CONDA_BACKUP
++++ '[' -z ']'
++++ unset GSETTINGS_SCHEMA_DIR
+++ PS1='(seekr2) '
+++ export PATH=/home/enarambulo/miniforge3/envs/seekr2/bin:/home/enarambulo/miniforge3/condabin:/home/enarambulo/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/bin/remote-cli:/usr/share/Modules/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin
+++ PATH=/home/enarambulo/miniforge3/envs/seekr2/bin:/home/enarambulo/miniforge3/condabin:/home/enarambulo/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/bin/remote-cli:/usr/share/Modules/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin
+++ export CONDA_PREFIX=/home/enarambulo/miniforge3/envs/seekr2
+++ CONDA_PREFIX=/home/enarambulo/miniforge3/envs/seekr2
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=seekr2
+++ CONDA_DEFAULT_ENV=seekr2
+++ export 'CONDA_PROMPT_MODIFIER=(seekr2) '
+++ CONDA_PROMPT_MODIFIER='(seekr2) '
+++ export CONDA_PREFIX_1=/home/enarambulo/miniforge3
+++ CONDA_PREFIX_1=/home/enarambulo/miniforge3
+++ export CONDA_EXE=/home/enarambulo/miniforge3/bin/conda
+++ CONDA_EXE=/home/enarambulo/miniforge3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/home/enarambulo/miniforge3/bin/python
+++ CONDA_PYTHON_EXE=/home/enarambulo/miniforge3/bin/python
+++ . /home/enarambulo/miniforge3/envs/seekr2/etc/conda/activate.d/libglib_activate.sh
++++ export GSETTINGS_SCHEMA_DIR_CONDA_BACKUP=
++++ GSETTINGS_SCHEMA_DIR_CONDA_BACKUP=
++++ export GSETTINGS_SCHEMA_DIR=/home/enarambulo/miniforge3/envs/seekr2/share/glib-2.0/schemas
++++ GSETTINGS_SCHEMA_DIR=/home/enarambulo/miniforge3/envs/seekr2/share/glib-2.0/schemas
+++ . /home/enarambulo/miniforge3/envs/seekr2/etc/conda/activate.d/libxml2-split_activate.sh
++++ test -n ''
++++ xml_catalog_files_libxml2=
++++ XML_CATALOG_FILES=
++++ conda_catalog_files=
++++ ifs_libxml2=' 	
+'
++++ IFS=' '
++++ rem=/home/enarambulo/miniforge3/envs/seekr2
++++ for pre in ${rem}
++++ test '' = /home/enarambulo/miniforge3/envs/seekr2
++++ conda_catalog_files=/home/enarambulo/miniforge3/envs/seekr2
++++ rem=
++++ IFS=' 	
+'
++++ conda_catalog_files='file:///home/enarambulo/miniforge3/envs/seekr2/etc/xml/catalog file:///etc/xml/catalog'
++++ export 'XML_CATALOG_FILES=file:///home/enarambulo/miniforge3/envs/seekr2/etc/xml/catalog file:///etc/xml/catalog'
++++ XML_CATALOG_FILES='file:///home/enarambulo/miniforge3/envs/seekr2/etc/xml/catalog file:///etc/xml/catalog'
++++ unset conda_catalog_files ifs_libxml2 rem
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ ROOT=/home/enarambulo/enarambulo/S_SEEKR2/seekr_7JRN_lig3
++ mkdir -p /home/enarambulo/enarambulo/S_SEEKR2/seekr_7JRN_lig3/logs
++ cd /home/enarambulo/enarambulo/S_SEEKR2/seekr_7JRN_lig3
++ source /home/enarambulo/enarambulo/S_SEEKR2/seekr_7JRN_lig3/env.sh
+++ export SEEKR_PROJ=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2
+++ SEEKR_PROJ=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2
+++ export MD_PROJ=/home/enarambulo/enarambulo/M_MDSimulations/2-MD_Setup/Plpro-compounds/WuXi_6/WuXi_6_equilibrated_pdbs
+++ MD_PROJ=/home/enarambulo/enarambulo/M_MDSimulations/2-MD_Setup/Plpro-compounds/WuXi_6/WuXi_6_equilibrated_pdbs
+++ export CONDA=/home/enarambulo/miniforge3/
+++ CONDA=/home/enarambulo/miniforge3/
+++ export OMM_PY=/home/enarambulo/miniforge3//envs/openmm_stable/bin/python
+++ OMM_PY=/home/enarambulo/miniforge3//envs/openmm_stable/bin/python
+++ export AMBERBIN=/home/enarambulo/miniforge3//envs/ambertools/bin
+++ AMBERBIN=/home/enarambulo/miniforge3//envs/ambertools/bin
+++ export AMBERHOME=/home/enarambulo/miniforge3//envs/ambertools
+++ AMBERHOME=/home/enarambulo/miniforge3//envs/ambertools
+++ export SEEKR_PY=/home/enarambulo/miniforge3//envs/seekr2/bin/python
+++ SEEKR_PY=/home/enarambulo/miniforge3//envs/seekr2/bin/python
+++ export XDG_CACHE_HOME=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache
+++ XDG_CACHE_HOME=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache
+++ export PIP_CACHE_DIR=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache/pip
+++ PIP_CACHE_DIR=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache/pip
+++ export CONDA_PKGS_DIRS=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache/conda_pkgs
+++ CONDA_PKGS_DIRS=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache/conda_pkgs
+++ export MPLCONFIGDIR=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache/matplotlib
+++ MPLCONFIGDIR=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache/matplotlib
+++ export TMPDIR=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/tmp
+++ TMPDIR=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/tmp
+++ export TMP=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/tmp
+++ TMP=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/tmp
+++ export TEMP=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/tmp
+++ TEMP=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/tmp
+++ mkdir -p /scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache /scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache/pip /scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache/conda_pkgs /scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/.cache/matplotlib /scratch/snorlax/enarambulo/BENG276_Final/SEEKR2/tmp
+++ echo '[env] SEEKR_PROJ=/scratch/snorlax/enarambulo/BENG276_Final/SEEKR2 ; MD_PROJ=/home/enarambulo/enarambulo/M_MDSimulations/2-MD_Setup/Plpro-compounds/WuXi_6/WuXi_6_equilibrated_pdbs ; caches+tmp in scratch'
++ source /home/enarambulo/enarambulo/S_SEEKR2/seekr_7JRN_lig3/scripts/gpu_common.sh
++ export PYTHONPATH=/home/enarambulo/software/seekr2/seekr2:
++ PYTHONPATH=/home/enarambulo/software/seekr2/seekr2:
++ [[ 1 -ge 1 ]]
++ CMD=status
++ shift
++ GPU_ARG=0
++ MMVT_INSTR=any
++ NAME=ligand3_wuxi
++ MODEL=models/ligand3_wuxi/model.xml
++ BOUND=build/ligand3_wuxi/bound.pdb
++ LOG=logs/ligand3_wuxi_hidr.log
++ N_LEGS=12
++ echo CUDA_VISIBLE_DEVICES=1
++ nvidia-smi
++ case "$CMD" in
++ cmd_status
++ local n
+++ count_hidr
+++ find models/ligand3_wuxi -path '*/building/hidr_smd_at_*.pdb'
+++ wc -l
++ n=13
++ echo '=== ligand3_wuxi status ==='
++ echo 'HIDR seeded PDBs: 13 / 12 (need 12 before MMVT)'
++ [[ -f logs/ligand3_wuxi_hidr.log ]]
+++ seq 0 15
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_0/prod
++ [[ -d models/ligand3_wuxi/anchor_0/prod ]]
++ ls models/ligand3_wuxi/anchor_0/prod/mmvt.restart1.out
++ echo '  anchor_0: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_1/prod
++ [[ -d models/ligand3_wuxi/anchor_1/prod ]]
++ ls models/ligand3_wuxi/anchor_1/prod/mmvt.restart1.out
++ echo '  anchor_1: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_2/prod
++ [[ -d models/ligand3_wuxi/anchor_2/prod ]]
++ ls models/ligand3_wuxi/anchor_2/prod/mmvt.restart1.out
++ echo '  anchor_2: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_3/prod
++ [[ -d models/ligand3_wuxi/anchor_3/prod ]]
++ ls models/ligand3_wuxi/anchor_3/prod/mmvt.restart1.out
++ echo '  anchor_3: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_4/prod
++ [[ -d models/ligand3_wuxi/anchor_4/prod ]]
++ ls models/ligand3_wuxi/anchor_4/prod/mmvt.restart1.out
++ echo '  anchor_4: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_5/prod
++ [[ -d models/ligand3_wuxi/anchor_5/prod ]]
++ ls models/ligand3_wuxi/anchor_5/prod/mmvt.restart1.out
++ echo '  anchor_5: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_6/prod
++ [[ -d models/ligand3_wuxi/anchor_6/prod ]]
++ ls models/ligand3_wuxi/anchor_6/prod/mmvt.restart1.out
++ echo '  anchor_6: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_7/prod
++ [[ -d models/ligand3_wuxi/anchor_7/prod ]]
++ ls models/ligand3_wuxi/anchor_7/prod/mmvt.restart1.out
++ echo '  anchor_7: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_8/prod
++ [[ -d models/ligand3_wuxi/anchor_8/prod ]]
++ ls models/ligand3_wuxi/anchor_8/prod/mmvt.restart1.out
++ echo '  anchor_8: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_9/prod
++ [[ -d models/ligand3_wuxi/anchor_9/prod ]]
++ ls models/ligand3_wuxi/anchor_9/prod/mmvt.restart1.out
++ echo '  anchor_9: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_10/prod
++ [[ -d models/ligand3_wuxi/anchor_10/prod ]]
++ ls models/ligand3_wuxi/anchor_10/prod/mmvt.restart1.out
++ echo '  anchor_10: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_11/prod
++ [[ -d models/ligand3_wuxi/anchor_11/prod ]]
++ ls models/ligand3_wuxi/anchor_11/prod/mmvt.restart1.out
++ echo '  anchor_11: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_12/prod
++ [[ -d models/ligand3_wuxi/anchor_12/prod ]]
++ ls models/ligand3_wuxi/anchor_12/prod/mmvt.restart1.out
++ echo '  anchor_12: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_13/prod
++ [[ -d models/ligand3_wuxi/anchor_13/prod ]]
++ ls models/ligand3_wuxi/anchor_13/prod/mmvt.restart1.out
++ echo '  anchor_13: prod output present'
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_14/prod
++ [[ -d models/ligand3_wuxi/anchor_14/prod ]]
++ for i in $(seq 0 15)
++ local prod=models/ligand3_wuxi/anchor_15/prod
++ [[ -d models/ligand3_wuxi/anchor_15/prod ]]
